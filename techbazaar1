@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TechBazaar – Products</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; background:#f4f6f8; color:#222; }
+    header{background:#0b63f8; color:#fff; padding:18px 20px; text-align:center; font-size:22px;}
+    .container{max-width:1100px;margin:24px auto;padding:0 16px;}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;}
+    .card{background:#fff;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,0.06);overflow:hidden;}
+    .card-body{padding:14px;}
+    .card h3{margin:6px 0;font-size:18px;}
+    .card p{margin:6px 0;color:#555;}
+    .card a {color:#0b63f8;text-decoration:none;font-weight:600;}
+    .price{font-weight:700;color:#111;margin-top:8px;font-size:16px;}
+    .cta {display:inline-block;margin-top:10px;padding:8px 12px;background:#0b63f8;color:#fff;border-radius:6px;text-decoration:none;}
+    footer{text-align:center;padding:18px;color:#666;margin-top:28px;}
+    @media(max-width:520px){ header{font-size:18px} .card h3{font-size:16px} }
+  </style>
+</head>
+<body>
+  <header>TechBazaar – Product List</header>
+
+  <div class="container">
+    <h2>Latest Phones (linked to TechBazaar)</h2>
+    <p style="color:#555;">Click product to open TechBazaar product page. Prices are placeholders — replace with real prices from https://techbazaar.pk</p>
+
+    <div class="grid">
+      <!-- Repeat card for each product -->
+      <div class="card">
+        <div class="card-body">
+          <h3>Motorola Edge 50 Fusion</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/edge-50-fusion-13619" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-edge-50">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/edge-50-fusion-13619" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3>Samsung Galaxy M35</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/galaxy-m35-13998" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-galaxy-m35">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/galaxy-m35-13998" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3>OnePlus Ace 5</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/ace-5-15535" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-ace-5">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/ace-5-15535" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3>Infinix Smart 9</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/smart-9-14327" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-smart-9">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/smart-9-14327" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3>Motorola Moto G35</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/moto-g35-5g-14660" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-moto-g35">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/moto-g35-5g-14660" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3>Tecno Spark 20</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/spark-20-13885" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-spark-20">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/spark-20-13885" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+      <!-- more cards -->
+      <div class="card">
+        <div class="card-body">
+          <h3>Motorola Moto G Stylus 5G</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/moto-g-stylus-5g-2024-13938" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-gstylus">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/moto-g-stylus-5g-2024-13938" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3>Samsung W25</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/w25-14572" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-w25">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/w25-14572" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3>Honor X8c</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/x8c-15471" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-x8c">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/x8c-15471" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+      <!-- continue rest -->
+      <div class="card">
+        <div class="card-body">
+          <h3>Honor 8X</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/8x-1484" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-8x">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/8x-1484" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3>Vivo iQOO 13</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/iqoo-13-global-15188" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-iqoo13">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/iqoo-13-global-15188" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3>Xiaomi Redmi K80 5G</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/redmi-k80-5g-14689" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-k80">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/redmi-k80-5g-14689" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3>nubia Red Magic 9 Pro</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/red-magic-9-pro-15302" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-rm9p">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/red-magic-9-pro-15302" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3>nubia Red Magic 9 Pro+</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/red-magic-9-pro-15309" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-rm9pp">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/red-magic-9-pro-15309" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3>Samsung Galaxy M14 5G Dual-SIM</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/galaxy-m14-5g-dual-sim-12732" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-m14">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/galaxy-m14-5g-dual-sim-12732" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3>Tecno Camon 40 Pro 5G</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/camon-40-pro-5g-16020" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-camon40">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/camon-40-pro-5g-16020" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3>Vivo T3 Ultra</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/t3-ultra-14214" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-t3u">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/t3-ultra-14214" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3>Infinix Zero 30 4G</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/zero-30-4g-10972" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-zero30">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/zero-30-4g-10972" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3>Vivo Y200 5G</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/y200-5g-13956" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-y200">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/y200-5g-13956" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3>OnePlus Ace 5 Pro</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/ace-5-pro-15528" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-ace5pro">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/ace-5-pro-15528" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3>OnePlus 13R</h3>
+          <p><a href="https://techbazaar.pk/specs/mobile/13r-15526" target="_blank" rel="noopener">View on TechBazaar</a></p>
+          <p class="price">Price: <span id="p-13r">—</span></p>
+          <a class="cta" href="https://techbazaar.pk/specs/mobile/13r-15526" target="_blank">Buy / Check</a>
+        </div>
+      </div>
+
+    </div> <!-- grid -->
+  </div> <!-- container -->
+
+  <footer>© 2025 TechBazaar.pk – Product preview (prices to be updated)</footer>
+</body>
+</html>
